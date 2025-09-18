@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+ENV/
+summarizer-env/
+
+# FastText models
+fasttext/
+
+# Cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large data files
+*.npy
+*.npz
+*.pkl
+*.h5
